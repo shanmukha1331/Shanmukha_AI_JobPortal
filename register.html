@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | AI-Based Job Portal</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h2>AI Job Portal</h2>
+
+        <nav>
+
+            <a href="../index.html">Home</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="login.html">Login</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="register-container">
+
+            <h1>Create Account</h1>
+
+            <p>Register to start applying for jobs.</p>
+
+            <form>
+
+                <label>Full Name</label><br>
+                <input type="text" placeholder="Enter your full name" required>
+
+                <br><br>
+
+                <label>Email Address</label><br>
+                <input type="email" placeholder="Enter your email" required>
+
+                <br><br>
+
+                <label>Phone Number</label><br>
+                <input type="tel" placeholder="Enter your phone number" required>
+
+                <br><br>
+
+                <label>Password</label><br>
+                <input type="password" placeholder="Create a password" required>
+
+                <br><br>
+
+                <label>Confirm Password</label><br>
+                <input type="password" placeholder="Confirm your password" required>
+
+                <br><br>
+
+                <label>Select Role</label><br>
+
+                <select required>
+
+                    <option value="">Choose Role</option>
+
+                    <option>Job Seeker</option>
+
+                    <option>Recruiter</option>
+
+                </select>
+
+                <br><br>
+
+                <button type="button" onclick="registerSuccess()">Register</button>
+
+            </form>
+
+            <br>
+
+            <p>
+                Already have an account?
+                <a href="login.html">Login Here</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 AI-Based Job Portal</p>
+
+    </footer>
+<script src="../js/script.js"></script>
+</body>
+
+</html>
